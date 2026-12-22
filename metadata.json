@@ -1,0 +1,6 @@
+{
+  "name": "Hammad Riaz Electronics",
+  "description": "Modern smartphones, digital watches, laptops, earbuds, LED TVs, speakers, computers, and accessories in Rohillan with direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
